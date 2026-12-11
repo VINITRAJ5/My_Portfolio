@@ -5,13 +5,13 @@ export const experiences = [
     id: 1,
     title: "Senior Software Engineer",
     company: "FoxMech Pvt Ltd",
-    duration: "(May 2024 - Nov 2026)"
+    duration: "(May 2024 - Dec 2026)"
   },
   {
     id: 2,
     title: 'Sr.Frontend Developer',
     company: "FoxMech(Proj -2 Under Trigyn)",
-    duration: "(May 2024 - Nov 2026)"
+    duration: "(May 2024 - Dec 2026)"
   },
   {
     id: 3,
